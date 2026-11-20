@@ -8,6 +8,8 @@ version = "0.1.0"
 install = "bundle config set --local path 'vendor/bundle' && bundle install"
 serve = "bundle exec jekyll serve -l -H localhost"
 build = "bundle exec jekyll build"
+build-prod = { cmd = "bundle exec jekyll build", env = { JEKYLL_ENV = "production" } }
+purgecss = "npx --yes purgecss@9.1.0 -c purgecss.config.js"
 cv = "tectonic -X compile assets/cv/JuiTe_cv.tex --outdir assets/pdf"
 install-hooks = "git config core.hooksPath .githooks"
 
@@ -18,3 +20,4 @@ make = ">=4.4.1,<5"
 ruby = "3.3.*"
 imagemagick = ">=7,<8"
 tectonic = ">=0.17.0,<0.18"
+nodejs = "22.*"

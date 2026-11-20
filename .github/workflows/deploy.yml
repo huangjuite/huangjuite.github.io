@@ -15,6 +15,8 @@ on:
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
+      - "pixi.toml"
+      - "pixi.lock"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -42,6 +44,8 @@ on:
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
+      - "pixi.toml"
+      - "pixi.lock"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -67,18 +71,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
+      # Ruby, Node and ImageMagick all come from pixi.lock, so the toolchain
+      # does not change when the runner image does.
+      - name: Setup pixi
+        uses: prefix-dev/setup-pixi@v0.11.3
         with:
-          ruby-version: "3.3.5"
-          bundler-cache: true
-      - name: Setup Node
-        uses: actions/setup-node@v4
+          pixi-version: v0.75.0
+          locked: true
+          cache: true
+      - name: Cache gems
+        uses: actions/cache@v4
         with:
-          node-version: "20"
-          cache: "npm"
-      - name: Install JS deps
-        run: npm ci
+          path: vendor/bundle
+          key: gems-${{ runner.os }}-${{ hashFiles('pixi.lock', 'Gemfile.lock') }}
+      - name: Install gems
+        run: pixi run install
       - name: Update _config.yml
         uses: fjogeleit/yaml-update-action@main
         with:
@@ -86,15 +93,10 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
-      - name: Install and Build
-        run: |
-          sudo apt-get update && sudo apt-get install -y imagemagick
-          export JEKYLL_ENV=production
-          bundle exec jekyll build
+      - name: Build
+        run: pixi run build-prod
       - name: Purge unused CSS
-        run: |
-          npm install -g purgecss
-          purgecss -c purgecss.config.js
+        run: pixi run purgecss
       - name: Deploy
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
