@@ -73,13 +73,10 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
 \entry{Research Intern, Bosch Research USA}{May 2026 -- Aug.\ 2026, Pittsburgh, PA}
 \mbox{}\hfill\textbf{May 2025 -- Aug.\ 2025, Pittsburgh, PA}
 \begin{itemize}
-  \item Developed a conditional latent diffusion model that synthesizes complex-valued, multi-antenna
-    range--Doppler radar spectra from lidar, camera, ego-motion, and radar waveform parameters.
-  \item Used a phase-preserving spectrum autoencoder with a flow-matching diffusion transformer, so
-    generated spectra can be processed with standard radar signal processing and pretrained networks.
-  \item Generated raw radar spectra from CARLA simulator scenes; augmenting radar foundation model
-    training with generated data gave gains on the I/Q-1M dataset equivalent to $2\times$ data scaling.
-  \item Built a large-scale training and evaluation pipeline; paper in submission.
+  \item Research on generative modeling of complex radar spectra with latent diffusion conditioned on lidar and camera.
+  \item Studied synthetic radar spectra for scaling radar foundation model training.
+  \item Built a radar simulator that generates complex radar spectra from simulated driving scenes.
+  \item Showed that synthetic spectra improve downstream radar perception.
 \end{itemize}
 
 \medskip
