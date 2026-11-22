@@ -2,7 +2,7 @@
 % Build: pixi run cv  (writes assets/pdf/JuiTe_cv.pdf, the PDF the site serves)
 \documentclass[11pt]{article}
 
-\usepackage[letterpaper, margin=0.65in]{geometry}
+\usepackage[letterpaper, hmargin=0.65in, vmargin=0.55in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{newtxtext}
 \usepackage{enumitem}
@@ -75,8 +75,6 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
 \begin{itemize}
   \item Research on generative modeling of complex radar spectra with latent diffusion conditioned on lidar and camera.
   \item Studied synthetic radar spectra for scaling radar foundation model training.
-  \item Built a radar simulator that generates complex radar spectra from simulated driving scenes.
-  \item Showed that synthetic spectra improve downstream radar perception.
 \end{itemize}
 
 \medskip
@@ -110,8 +108,24 @@ Assistive Robotics Group, advised by Prof.\ Hsueh-Cheng Wang.
 Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Modal Learning, Field Robotics
 
 %-------------------------------------------------------------------- Publications
+\newpage
 \section{Selected Projects \& Publications}
 \begin{itemize}[itemsep=4pt]
+  \item \textbf{Generative Simulation}
+  \begin{itemize}
+    \item \me{Jui-Te Huang}, Tianshu Huang, Zhaowei Zhang, John Miller, Jiayi Wang, Michael Kaess,
+      and Anthony Rowe,
+      ``ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion,''
+      in submission, 2026.
+  \end{itemize}
+
+  \item \textbf{Large-Scale Multimodal Perception Dataset}
+  \begin{itemize}
+    \item \me{Jui-Te Huang*}, Parv Maheshwari*, Tianshu Huang*, et al.,
+      ``Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data,''
+      in submission, 2026. (*Equal contribution)
+  \end{itemize}
+
   \item \textbf{Radar-Inertial Odometry and Mapping}
   \begin{itemize}[itemsep=3pt]
     \item \me{Jui-Te Huang}, Tianshu Huang, Anthony Rowe, and Michael Kaess,
@@ -172,7 +186,6 @@ Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Mo
 \section{Skills}
 \begin{itemize}
   \item \textbf{Programming Languages:} C++, Python, CUDA
-  \item \textbf{Software, Middleware, and Libraries:} ROS, Docker, OpenCV, Open3D, PCL
   \item \textbf{Deep Learning / Optimization Frameworks:} PyTorch, JAX, GTSAM
   \item \textbf{Manufacturing:} Autodesk Fusion, KiCAD, 3D Printing, PCB Design
 \end{itemize}
