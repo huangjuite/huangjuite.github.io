@@ -42,7 +42,7 @@ Email: juiteh@andrew.cmu.edu
 %-------------------------------------------------------------------- Education
 \section{Education}
 \entry{Carnegie Mellon University}{Pittsburgh, PA}
-PhD in Robotics \hfill \textbf{Current}\\
+PhD in Robotics \hfill \textbf{Expected Fall 2028}\\
 MS in Robotics (MSR) \hfill \textbf{May 2024}
 
 \medskip
@@ -54,10 +54,15 @@ BS, MS in Electrical and Computer Engineering \hfill \textbf{Aug.\ 2021}
 \entry{Research Assistant, Carnegie Mellon University}{Sep.\ 2022 -- present, Pittsburgh, PA}
 Robot Perception Lab, advised by Prof.\ Michael Kaess.
 \begin{itemize}
+  \item Radar Foundation Models: learning from the raw mmWave radar spectrum.
+  \begin{itemize}
+    \item Developed uncertainty-aware velocity learning on a radar foundation model for radar-inertial odometry
+      from raw I/Q signals.
+    \item Research on self-supervised pretraining of radar foundation models with phase-aware masked reconstruction.
+    \item Research on neural compression of complex radar spectra for storage-efficient training at scale.
+  \end{itemize}
   \item Radar-Inertial State Estimation and Mapping using mmWave Imaging Radar.
   \begin{itemize}
-    \item Research on robust state estimation in adverse environmental conditions.
-    \item Research on learning-based radar signal processing for state estimation.
     \item Implemented radar-visual-inertial sensor fusion state estimation.
     \item Developed a large-scale outdoor SLAM system using multiple high-resolution imaging radars.
   \end{itemize}
@@ -66,7 +71,7 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
     \item Implemented a MIMO signal processing pipeline that generates radar point clouds from raw digital signals.
     \item Implemented Synthetic Aperture Radar algorithms to create mmWave radar occupancy maps.
   \end{itemize}
-  \item Built a multi-modal sensor rig (radar, LiDAR, stereo RGB/thermal/event cameras) and co-led a large-scale data collection campaign.
+  \item Built a multi-modal sensor rig (radar, LiDAR, stereo RGB/thermal/event cameras) and co-led a 100-hour data collection campaign.
 \end{itemize}
 
 \medskip
@@ -81,41 +86,46 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
 \entry{Research Intern, University of Washington}{Sep.\ 2021 -- Feb.\ 2022, Seattle, WA}
 Information Processing Lab, advised by Prof.\ Jenq-Neng Hwang.
 \begin{itemize}
-  \item Built and calibrated a sensor system to collect synchronized data for radar multi-object tracking.
-  \item Learning-based multi-object detection and tracking using mmWave imaging radar.
-  \item 3D multi-object tracking using LiDAR and visual depth estimation.
+  \item Built and calibrated a synchronized sensor system and developed learning-based multi-object
+    detection and tracking using mmWave imaging radar.
 \end{itemize}
 
 \medskip
 \entry{Research Assistant, National Chiao Tung University}{Jun.\ 2018 -- Aug.\ 2021, Hsinchu, Taiwan}
 Assistive Robotics Group, advised by Prof.\ Hsueh-Cheng Wang.
 \begin{itemize}
-  \item DARPA Subterranean Challenge, SLAM and Deep Reinforcement Learning Navigation.
-  \begin{itemize}
-    \item Research on navigation using sim-to-real deep reinforcement learning.
-    \item Research on cross-modal learning to navigate robots through smoke using mmWave radar.
-    \item Team NCTU, Software Team Lead and Human Supervisor in SubT Challenge: Urban Circuit.
-    \item Implemented a LiDAR SLAM system for large-scale underground environments.
-  \end{itemize}
-  \item Maritime RobotX Challenge, Autonomous Surface Vehicle.
-  \begin{itemize}
-    \item Built the sensor and computation system for an autonomous boat (WAM-V).
-  \end{itemize}
+  \item DARPA Subterranean Challenge: Software Team Lead and Human Supervisor for Team NCTU in the
+    Urban Circuit; LiDAR SLAM and deep reinforcement learning navigation through smoke using mmWave radar.
+  \item Maritime RobotX Challenge: built the sensor and computation system for an autonomous boat (WAM-V).
 \end{itemize}
 
 %-------------------------------------------------------------------- Interests
 \section{Research Interests}
 Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Modal Learning, Field Robotics
 
+%-------------------------------------------------------------------- Skills
+\section{Skills}
+\begin{itemize}
+  \item \textbf{Programming Languages:} C++, Python, CUDA
+  \item \textbf{Deep Learning / Optimization Frameworks:} PyTorch, JAX, GTSAM
+  \item \textbf{Manufacturing:} Autodesk Fusion, KiCAD, 3D Printing, PCB Design
+\end{itemize}
+
 %-------------------------------------------------------------------- Publications
 \newpage
 \section{Selected Projects \& Publications}
 \begin{itemize}[itemsep=4pt]
-  \item \textbf{Generative Simulation}
-  \begin{itemize}
+  \item \textbf{Radar Foundation Models}
+  \begin{itemize}[itemsep=3pt]
     \item \me{Jui-Te Huang}, Tianshu Huang, Zhaowei Zhang, John Miller, Jiayi Wang, Michael Kaess,
       and Anthony Rowe,
       ``ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion,''
+      in submission, 2026.
+    \item Tianshu Huang, Zhaowei Zhang, \me{Jui-Te Huang}, and Anthony Rowe,
+      ``Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction,''
+      in submission, 2026.
+    \item Zhaowei Zhang, Tianshu Huang, \me{Jui-Te Huang}, and Anthony Rowe,
+      ``Complex-Domain Neural Radar Compression for Byte-Efficient Learning,''
       in submission, 2026.
   \end{itemize}
 
@@ -180,14 +190,6 @@ Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Mo
   \item Teaching Assistant, NCTU: Sensing and Intelligent Systems, Human-Centric Computing Lab,
     Introduction to Artificial Intelligence.
   \item Reviewer for IEEE IROS, ICRA, RA-L, T-ASE.
-\end{itemize}
-
-%-------------------------------------------------------------------- Skills
-\section{Skills}
-\begin{itemize}
-  \item \textbf{Programming Languages:} C++, Python, CUDA
-  \item \textbf{Deep Learning / Optimization Frameworks:} PyTorch, JAX, GTSAM
-  \item \textbf{Manufacturing:} Autodesk Fusion, KiCAD, 3D Printing, PCB Design
 \end{itemize}
 
 \end{document}
