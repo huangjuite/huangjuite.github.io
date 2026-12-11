@@ -32,3 +32,35 @@
   padding: 0.25rem 1rem;
   font-size: 0.875rem;
 }
+
+// Local override: shrink the about-page social icons (GitHub / LinkedIn /
+// Scholar). Theme default (al_folio_core _components.scss) is 4rem.
+.social .contact-icons {
+  font-size: 2.75rem;
+
+  a {
+    img {
+      width: 2.2rem;
+      height: 2.2rem;
+      margin-bottom: 0.7rem;
+    }
+
+    svg {
+      width: 2.4rem;
+      height: 2.75rem;
+      margin-bottom: 0.35rem;
+
+      image {
+        width: 2.4rem;
+        height: 2.4rem;
+      }
+    }
+  }
+}
+
+// Local override: hide the venue badge (the bib entry's "abbr" field, e.g.
+// "IROS") that the theme draws above each publication's preview image. The
+// venue still appears in the citation text beside it.
+.publications ol.bibliography li .abbr abbr.badge {
+  display: none;
+}
