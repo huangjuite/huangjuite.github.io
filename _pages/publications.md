@@ -15,6 +15,10 @@ nav_order: 2
 
 <div class="publications">
 
+<h2 class="bibliography">in review</h2>
+
+{% bibliography --file in_review --group_by none %}
+
 {% bibliography %}
 
 </div>

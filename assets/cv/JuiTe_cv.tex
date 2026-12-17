@@ -53,39 +53,31 @@ BS, MS in Electrical and Computer Engineering \hfill \textbf{Aug.\ 2021}
 \section{Experience}
 \entry{Research Assistant, Carnegie Mellon University}{Sep.\ 2022 -- present, Pittsburgh, PA}
 Robot Perception Lab, advised by Prof.\ Michael Kaess.
-\begin{itemize}
-  \item Radar Foundation Models: learning from the raw mmWave radar spectrum.
-  \begin{itemize}
-    \item Developed uncertainty-aware velocity learning on a radar foundation model for radar-inertial odometry
-      from raw I/Q signals.
-    \item Research on self-supervised pretraining of radar foundation models with phase-aware masked reconstruction.
-    \item Research on neural compression of complex radar spectra for storage-efficient training at scale.
-  \end{itemize}
-  \item Radar-Inertial State Estimation and Mapping using mmWave Imaging Radar.
-  \begin{itemize}
-    \item Implemented radar-visual-inertial sensor fusion state estimation.
-    \item Developed a large-scale outdoor SLAM system using multiple high-resolution imaging radars.
-  \end{itemize}
-  \item GPU-accelerated radar signal processing.
-  \begin{itemize}
-    \item Implemented a MIMO signal processing pipeline that generates radar point clouds from raw digital signals.
-    \item Implemented Synthetic Aperture Radar algorithms to create mmWave radar occupancy maps.
-  \end{itemize}
-  \item Built a multi-modal sensor rig (radar, LiDAR, stereo RGB/thermal/event cameras) and co-led a 100-hour data collection campaign.
+\begin{itemize}[itemsep=3pt]
+  \item Foundation Models for Radar: uncertainty-aware velocity learning for radar-inertial odometry
+    from raw I/Q signals, self-supervised pretraining with phase-aware masked reconstruction, and neural
+    compression of complex radar spectra for storage-efficient training at scale.
+  \item Geometry Models with Radar: radar fusion for metric-scale VGGT, and a radar geometry grounded transformer.
+  \item Radar-Inertial State Estimation and Mapping: radar-visual-inertial sensor fusion and a
+    large-scale outdoor SLAM system using multiple high-resolution mmWave imaging radars.
+  \item GPU-accelerated Signal Processing for Radar: classical signal processing and Synthetic Aperture
+    Radar algorithms for mmWave radar occupancy maps.
+  \item Multi-modal Data Collection: built a sensor rig (radar, LiDAR, stereo RGB/thermal/event cameras)
+    and co-led a 100-hour data collection campaign.
 \end{itemize}
 
 \medskip
 \entry{Research Intern, Bosch Research USA}{May 2026 -- Aug.\ 2026, Pittsburgh, PA}
 \mbox{}\hfill\textbf{May 2025 -- Aug.\ 2025, Pittsburgh, PA}
-\begin{itemize}
+\begin{itemize}[itemsep=3pt]
   \item Research on generative modeling of complex radar spectra with latent diffusion conditioned on lidar and camera.
-  \item Studied synthetic radar spectra for scaling radar foundation model training.
+  \item Demonstrated that synthetic radar spectra can scale radar foundation model training.
 \end{itemize}
 
 \medskip
 \entry{Research Intern, University of Washington}{Sep.\ 2021 -- Feb.\ 2022, Seattle, WA}
 Information Processing Lab, advised by Prof.\ Jenq-Neng Hwang.
-\begin{itemize}
+\begin{itemize}[itemsep=3pt]
   \item Built and calibrated a synchronized sensor system and developed learning-based multi-object
     detection and tracking using mmWave imaging radar.
 \end{itemize}
@@ -93,7 +85,7 @@ Information Processing Lab, advised by Prof.\ Jenq-Neng Hwang.
 \medskip
 \entry{Research Assistant, National Chiao Tung University}{Jun.\ 2018 -- Aug.\ 2021, Hsinchu, Taiwan}
 Assistive Robotics Group, advised by Prof.\ Hsueh-Cheng Wang.
-\begin{itemize}
+\begin{itemize}[itemsep=3pt]
   \item DARPA Subterranean Challenge: Software Team Lead and Human Supervisor for Team NCTU in the
     Urban Circuit; LiDAR SLAM and deep reinforcement learning navigation through smoke using mmWave radar.
   \item Maritime RobotX Challenge: built the sensor and computation system for an autonomous boat (WAM-V).
@@ -101,46 +93,50 @@ Assistive Robotics Group, advised by Prof.\ Hsueh-Cheng Wang.
 
 %-------------------------------------------------------------------- Interests
 \section{Research Interests}
-Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Modal Learning, Field Robotics
+Multi-Modal Learning, Generative Sensor Simulation, Radar Perception, SLAM, State Estimation, Field Robotics
 
 %-------------------------------------------------------------------- Skills
 \section{Skills}
 \begin{itemize}
-  \item \textbf{Programming Languages:} C++, Python, CUDA
+  \item \textbf{Programming Languages:} Python, C++, CUDA
   \item \textbf{Deep Learning / Optimization Frameworks:} PyTorch, JAX, GTSAM
-  \item \textbf{Manufacturing:} Autodesk Fusion, KiCAD, 3D Printing, PCB Design
+  \item \textbf{Manufacturing:} Autodesk Fusion, 3D Printing, PCB Design
 \end{itemize}
 
 %-------------------------------------------------------------------- Publications
 \newpage
 \section{Selected Projects \& Publications}
 \begin{itemize}[itemsep=4pt]
-  \item \textbf{Radar Foundation Models}
+  \item \textbf{Foundation Models for Radar}
   \begin{itemize}[itemsep=3pt]
     \item \me{Jui-Te Huang}, Tianshu Huang, Zhaowei Zhang, John Miller, Jiayi Wang, Michael Kaess,
       and Anthony Rowe,
       ``ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion,''
-      in submission, 2026.
+      in review, 2026.
     \item Tianshu Huang, Zhaowei Zhang, \me{Jui-Te Huang}, and Anthony Rowe,
       ``Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction,''
-      in submission, 2026.
+      in review, 2026.
     \item Zhaowei Zhang, Tianshu Huang, \me{Jui-Te Huang}, and Anthony Rowe,
       ``Complex-Domain Neural Radar Compression for Byte-Efficient Learning,''
-      in submission, 2026.
+      in review, 2026.
+    \item Jihwan Kim, Tianshu Huang, Ayaan Shaikh, \me{Jui-Te Huang}, Evren Gokcen,
+      Sudershan Boovaraghavan, and Anthony Rowe,
+      ``Learning to Perceive with Ultra-Wideband Radar,''
+      in review, 2026.
   \end{itemize}
 
   \item \textbf{Large-Scale Multimodal Perception Dataset}
   \begin{itemize}
     \item \me{Jui-Te Huang*}, Parv Maheshwari*, Tianshu Huang*, et al.,
       ``Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data,''
-      in submission, 2026. (*Equal contribution)
+      in review, 2026. (*Equal contribution)
   \end{itemize}
 
   \item \textbf{Radar-Inertial Odometry and Mapping}
   \begin{itemize}[itemsep=3pt]
     \item \me{Jui-Te Huang}, Tianshu Huang, Anthony Rowe, and Michael Kaess,
       ``UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry,''
-      in submission, 2026. \textbf{Best Student Poster}, ICRA 2026 Radar in Robotics Workshop.
+      \textit{IEEE Robotics and Automation Letters (RA-L)}, 2026. \textbf{Best Student Poster}, ICRA 2026 Radar in Robotics Workshop.
     \item \me{Jui-Te Huang*}, Ruoyang Xu*.
       \"Orebro 4D-Radar SLAM Challenge, \textbf{1st place}. ICRA 2026 Radar in Robotics Workshop.
     \item \me{Jui-Te Huang}, Ruoyang Xu, and Michael Kaess,
@@ -151,7 +147,7 @@ Radar Perception, SLAM, State Estimation, Generative Sensor Simulation, Multi-Mo
       \textit{IEEE International Conference on Robotics and Automation (ICRA)}, 2024.
   \end{itemize}
 
-  \item \textbf{Radar Multi-Object Tracking for Autonomous Driving}
+  \item \textbf{Multi-Object Tracking for Autonomous Driving with Radar}
   \begin{itemize}
     \item Y.~Wang, J.-H.~Cheng, \me{J.-T.~Huang}, S.-Y.~Kuan, Q.~Fu, C.~Ni, S.~Hao, G.~Wang,
       G.~Xing, H.~Liu, and J.-N.~Hwang,

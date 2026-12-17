@@ -1,0 +1,8 @@
+<div class="publications">
+  <details class="paper-group" open>
+    <summary><span>papers in review</span></summary>
+    {% bibliography --file in_review --group_by none --query @*[selected=true]* %}
+  </details>
+  <div class="paper-group-title"><span>published papers</span></div>
+  {% bibliography --group_by none --query @*[selected=true]* %}
+</div>
