@@ -24,9 +24,9 @@
 \setlist[itemize,2]{label=$\circ$, leftmargin=1.2em}
 
 % \entry{left bold}{right bold}
-\newcommand{\entry}[2]{\textbf{#1}\hfill\textbf{#2}\\}
+\newcommand{\entry}[2]{\textbf{#1}\hfill\textbf{#2}\par}
 % \me{name} highlights my name in publication lists
-\newcommand{\me}[1]{\textbf{#1}}
+\newcommand{\me}[1]{\underline{#1}}
 
 \begin{document}
 
@@ -57,7 +57,7 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
   \item Foundation Models for Radar: uncertainty-aware velocity learning for radar-inertial odometry
     from raw I/Q signals, self-supervised pretraining with phase-aware masked reconstruction, and neural
     compression of complex radar spectra for storage-efficient training at scale.
-  \item Geometry Models with Radar: radar fusion for metric-scale VGGT, and a radar geometry grounded transformer.
+  \item Geometry Models with Radar: radar fusion for metric-scale VGGT; radar geometry grounded transformer.
   \item Radar-Inertial State Estimation and Mapping: radar-visual-inertial sensor fusion and a
     large-scale outdoor SLAM system using multiple high-resolution mmWave imaging radars.
   \item GPU-accelerated Signal Processing for Radar: classical signal processing and Synthetic Aperture
@@ -67,8 +67,7 @@ Robot Perception Lab, advised by Prof.\ Michael Kaess.
 \end{itemize}
 
 \medskip
-\entry{Research Intern, Bosch Research USA}{May 2026 -- Aug.\ 2026, Pittsburgh, PA}
-\mbox{}\hfill\textbf{May 2025 -- Aug.\ 2025, Pittsburgh, PA}
+\entry{Research Intern, Bosch Research USA}{Summers 2025 \& 2026, Pittsburgh, PA}
 \begin{itemize}[itemsep=3pt]
   \item Research on generative modeling of complex radar spectra with latent diffusion conditioned on lidar and camera.
   \item Demonstrated that synthetic radar spectra can scale radar foundation model training.
@@ -83,7 +82,7 @@ Information Processing Lab, advised by Prof.\ Jenq-Neng Hwang.
 \end{itemize}
 
 \medskip
-\entry{Research Assistant, National Chiao Tung University}{Jun.\ 2018 -- Aug.\ 2021, Hsinchu, Taiwan}
+\entry{Research Assistant, National Yang Ming Chiao Tung University}{Jun.\ 2018 -- Aug.\ 2021, Hsinchu, Taiwan}
 Assistive Robotics Group, advised by Prof.\ Hsueh-Cheng Wang.
 \begin{itemize}[itemsep=3pt]
   \item DARPA Subterranean Challenge: Software Team Lead and Human Supervisor for Team NCTU in the
@@ -107,75 +106,71 @@ Multi-Modal Learning, Generative Sensor Simulation, Radar Perception, SLAM, Stat
 \newpage
 \section{Selected Projects \& Publications}
 \begin{itemize}[itemsep=4pt]
-  \item \textbf{Foundation Models for Radar}
-  \begin{itemize}[itemsep=3pt]
-    \item \me{Jui-Te Huang}, Tianshu Huang, Zhaowei Zhang, John Miller, Jiayi Wang, Michael Kaess,
-      and Anthony Rowe,
-      ``ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion,''
-      in review, 2026.
-    \item Tianshu Huang, Zhaowei Zhang, \me{Jui-Te Huang}, and Anthony Rowe,
-      ``Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction,''
-      in review, 2026.
-    \item Zhaowei Zhang, Tianshu Huang, \me{Jui-Te Huang}, and Anthony Rowe,
-      ``Complex-Domain Neural Radar Compression for Byte-Efficient Learning,''
-      in review, 2026.
-    \item Jihwan Kim, Tianshu Huang, Ayaan Shaikh, \me{Jui-Te Huang}, Evren Gokcen,
-      Sudershan Boovaraghavan, and Anthony Rowe,
-      ``Learning to Perceive with Ultra-Wideband Radar,''
-      in review, 2026.
-  \end{itemize}
-
   \item \textbf{Large-Scale Multimodal Perception Dataset}
   \begin{itemize}
-    \item \me{Jui-Te Huang*}, Parv Maheshwari*, Tianshu Huang*, et al.,
-      ``Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data,''
-      in review, 2026. (*Equal contribution)
+    \item Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data\\
+      \me{Jui-Te Huang*}, Parv Maheshwari*, Tianshu Huang*, and 21 other authors,
+      in review, 2026. \mbox{(*Equal contribution)}
+  \end{itemize}
+
+  \item \textbf{Foundation Models for Radar}
+  \begin{itemize}[itemsep=3pt]
+    \item ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion\\
+      \me{Jui-Te Huang}, Tianshu Huang, Zhaowei Zhang, John Miller, Jiayi Wang, Michael Kaess,
+      and Anthony Rowe,
+      in review, 2026.
+    \item Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction\\
+      Tianshu Huang, Zhaowei Zhang, \me{Jui-Te Huang}, and Anthony Rowe,
+      in review, 2026.
+    \item Complex-Domain Neural Radar Compression for Byte-Efficient Learning\\
+      Zhaowei Zhang, Tianshu Huang, \me{Jui-Te Huang}, and Anthony Rowe,
+      in review, 2026.
+    \item Learning to Perceive with Ultra-Wideband Radar\\
+      Jihwan Kim, Tianshu Huang, Ayaan Shaikh, \me{Jui-Te Huang}, Evren Gokcen,
+      Sudershan Boovaraghavan, and Anthony Rowe,
+      in review, 2026.
   \end{itemize}
 
   \item \textbf{Radar-Inertial Odometry and Mapping}
   \begin{itemize}[itemsep=3pt]
-    \item \me{Jui-Te Huang}, Tianshu Huang, Anthony Rowe, and Michael Kaess,
-      ``UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry,''
-      \textit{IEEE Robotics and Automation Letters (RA-L)}, 2026. \textbf{Best Student Poster}, ICRA 2026 Radar in Robotics Workshop.
-    \item \me{Jui-Te Huang*}, Ruoyang Xu*.
-      \"Orebro 4D-Radar SLAM Challenge, \textbf{1st place}. ICRA 2026 Radar in Robotics Workshop.
-    \item \me{Jui-Te Huang}, Ruoyang Xu, and Michael Kaess,
-      ``Millimeter Wave Radar: From Synthetic Aperture to Probabilistic Mapping,''
+    \item UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry\\
+      \me{Jui-Te Huang}, Tianshu Huang, Anthony Rowe, and Michael Kaess,
+      \textit{IEEE Robotics and Automation Letters \mbox{(RA-L)}}, 2026. \textbf{Best Student Poster Award}, Radar in Robotics Workshop at IEEE ICRA 2026.
+    \item \"Orebro 4D-Radar SLAM Challenge, \textbf{1st place}\\
+      \me{Jui-Te Huang*} and Ruoyang Xu*,
+      Radar in Robotics Workshop at IEEE ICRA 2026.
+    \item Millimeter Wave Radar: From Synthetic Aperture to Probabilistic Mapping\\
+      \me{Jui-Te Huang}, Ruoyang Xu, and Michael Kaess,
       \textit{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, 2026.
-    \item \me{Jui-Te Huang}, Ruoyang Xu, Akshay Hinduja, and Michael Kaess,
-      ``Multi-Radar Inertial Odometry for 3D State Estimation using mmWave Imaging Radar,''
-      \textit{IEEE International Conference on Robotics and Automation (ICRA)}, 2024.
+    \item Multi-Radar Inertial Odometry for 3D State Estimation using mmWave Imaging Radar\\
+      \me{Jui-Te Huang}, Ruoyang Xu, Akshay Hinduja, and Michael Kaess,
+      \textit{IEEE International Conference on Robotics and Automation (ICRA)},~2024.
   \end{itemize}
 
   \item \textbf{Multi-Object Tracking for Autonomous Driving with Radar}
   \begin{itemize}
-    \item Y.~Wang, J.-H.~Cheng, \me{J.-T.~Huang}, S.-Y.~Kuan, Q.~Fu, C.~Ni, S.~Hao, G.~Wang,
-      G.~Xing, H.~Liu, and J.-N.~Hwang,
-      ``Vision meets mmWave Radar: 3D Object Perception Benchmark for Autonomous Driving,''
+    \item Vision meets mmWave Radar: 3D Object Perception Benchmark for Autonomous Driving\\
+      Yizhou Wang, Jen-Hao Cheng, \me{Jui-Te Huang}, Sheng-Yao Kuan, Qiqian Fu, Chiming Ni,
+      Shengyu Hao, Gaoang Wang, Guanbin Xing, Hui Liu, and Jenq-Neng Hwang,
       \textit{IEEE Intelligent Vehicles Symposium (IV)}, 2023.
   \end{itemize}
 
   \item \textbf{Search and Rescue in DARPA Subterranean Challenge}
   \begin{itemize}
-    \item C.-L.~Lu*, \me{J.-T.~Huang*}, et al.,
-      ``A Heterogeneous Unmanned Ground Vehicle and Blimp Robot Team for Search and Rescue
-      using Data-driven Autonomy and Communication-aware Navigation,''
+    \item A Heterogeneous Unmanned Ground Vehicle and Blimp Robot Team for Search and Rescue
+      using Data-driven Autonomy and Communication-aware Navigation\\
+      Chen-Lung Lu*, \me{Jui-Te Huang*}, and 14 other authors,
       \textit{Field Robotics, Special Issue: Advancements and Lessons Learned during Phase I \& II
-      of the DARPA Subterranean Challenge}, 2022. (*Equal contribution)
+      of the DARPA Subterranean Challenge}, 2022. \mbox{(*Equal contribution)}
   \end{itemize}
 
   \item \textbf{Cross-modal Learning and Reinforcement Learning for Navigation}
   \begin{itemize}[itemsep=3pt]
-    \item \me{J.-T.~Huang}, C.-L.~Lu, P.-K.~Chang, C.-I~Huang, C.-C.~Hsu, Z.~L.~Ewe, P.-J.~Huang,
-      and H.-C.~Wang,
-      ``Cross-Modal Contrastive Learning of Representations for Navigation using Lightweight,
-      Low-Cost Millimeter Wave Radar for Adverse Environmental Conditions,''
-      \textit{IEEE Robotics and Automation Letters (RA-L)}, 6(2), 3333--3340, 2021.
-    \item C.-L.~Lu, Z.-Y.~Liu, \me{J.-T.~Huang}, C.-I~Huang, B.-H.~Wang, Y.~Chen, N.-H.~Wu,
-      H.-C.~Wang, L.~Giarr\'e, and P.-Y.~Kuo,
-      ``Assistive Navigation using Deep Reinforcement Learning Guiding Robot with UWB/Voice
-      Beacons and Semantic Feedbacks for Blind and Visually Impaired People,''
-      \textit{Frontiers in Robotics and AI}, 2021.
+    \item Cross-Modal Contrastive Learning of Representations for Navigation using Lightweight,
+      Low-Cost Millimeter Wave Radar for Adverse Environmental Conditions\\
+      \me{Jui-Te Huang}, Chen-Lung Lu, Po-Kai Chang, Ching-I Huang, Chao-Chun Hsu, Zu Lin Ewe,
+      Po-Jui Huang, and Hsueh-Cheng Wang,
+      \textit{IEEE Robotics and Automation Letters \mbox{(RA-L)}}, 6(2), 3333--3340,~2021.
   \end{itemize}
 \end{itemize}
 
@@ -183,9 +178,9 @@ Multi-Modal Learning, Generative Sensor Simulation, Radar Perception, SLAM, Stat
 \section{Academic Service}
 \begin{itemize}
   \item Teaching Assistant, CMU: 16-833 Robot Localization and Mapping, 16-822 Geometry-based Methods in Vision.
-  \item Teaching Assistant, NCTU: Sensing and Intelligent Systems, Human-Centric Computing Lab,
-    Introduction to Artificial Intelligence.
-  \item Reviewer for IEEE IROS, ICRA, RA-L, T-ASE.
+  \item Teaching Assistant, NYCU: Sensing and Intelligent Systems, Human-Centric Computing Lab,
+    Introduction to AI.
+  \item Reviewer for IEEE RA-L, ICRA, IROS, T-ASE.
 \end{itemize}
 
 \end{document}
